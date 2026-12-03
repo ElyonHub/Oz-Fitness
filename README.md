@@ -3,6 +3,7 @@
 
 | | |
 |---|---|
+| Tema | Aplicaciones · Oz Fitness |
 | Qué es | OZ Fitness Gym — rutinas por QR |
 | Estado | Demo |
 | Sitio | https://oz.elyonhub.com.mx (GitHub Pages) |
